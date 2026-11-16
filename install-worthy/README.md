@@ -26,3 +26,9 @@ All four icons are unmodified, official Apple-served 128×128 PNG renditions. So
 Stable first-use links use `?installed=quietsense`, `?installed=jet-lag-bye`, `?installed=timerbar` and `?installed=spinhop`. They are voluntary and contain no personal app data. Every recognized link shows the actual icon, product name and first step beside the free newsletter offer. New product guide/web-preview links lead to the existing canonical product hub, not a duplicate catalog.
 
 `sync-catalog.mjs` generates the HTML and scoped sitemap. The generator preserves shared consent controls. Product destination links use simple UTM labels; they are attribution labels, not a record of clicks. New tools contain no app telemetry or remote runtime dependencies.
+
+## TokBGM launch preparation (2026-11-15)
+
+TokBGM 1.0.0 (6829609860) is WAITING_FOR_REVIEW in the Hwechul Cho account; public US App Store lookup returns no listing. It is registered in `catalog.js` as `tokbgm` with `visible: false`, so it is absent from install links, generated catalog pages and its sitemap until a public release is verified. The studio homepage links to an explicitly In App Review preview at `/tokbgm/`; no install CTA is shown there.
+
+The real 128×128 icon was downloaded from Apple's uploaded-build artwork URL, stored at `../assets/apps/tokbgm/icon-128.png`, and copied unchanged to `icons/tokbgm.png`. Its exact URL, build state and owned screenshot/preview provenance are in `../assets/apps/tokbgm/sources.json`. A pending-build icon is not evidence of a public release. On first public release, verify ASC and public availability, set `visible: true`, refresh the landing-page status/download CTA and indexability, and run the catalog generator.
