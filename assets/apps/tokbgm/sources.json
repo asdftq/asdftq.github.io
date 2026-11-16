@@ -1,0 +1,14 @@
+{
+  "date": "2026-11-15",
+  "app_id": "6829609860",
+  "repository": "https://github.com/asdftq/TokBGM",
+  "version": "1.0.0",
+  "build": "1000000",
+  "release_state": "WAITING_FOR_REVIEW",
+  "public_app_store_lookup_results": 0,
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cd/ca/33/cdca33f3-2c12-5fc5-0152-b264fb91b837/AppIcon76x76@2x_U007eipad.png/128x128bb.png",
+  "icon_provenance": "Official Apple-served 128x128 rendition of the uploaded release build icon; not a public-release assertion.",
+  "screenshots": "Owned release captures from iPhone 17 Pro Max / iOS 26.5, resized without changing app content.",
+  "preview": "23.5-second native capture used in the submitted App Store preview, silent stereo audio.",
+  "source_evidence": "/Users/flrngel/.codex/visualizations/2026/11/16/01a1e233-e6a8-7642-869f-b848cea80597/release-review.html"
+}

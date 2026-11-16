@@ -4,6 +4,19 @@
 // Android, another browser, or the web. Set `visible` to false to stage it.
 window.INSTALL_WORTHY_CATALOG = [
   {
+    id: "tokbgm",
+    shortName: "TokBGM",
+    name: "TokBGM: Sound Countdown",
+    icon: "icons/tokbgm.png",
+    description: "Get into position before your sound begins, with a 0–30 second countdown and individually selectable cues.",
+    firstStep: "Paste a public TikTok post link for a sound you have permission to play, choose a delay, then start the countdown.",
+    details: "Adjust music and cue volume, choose a starting point, loop for another take, and revisit local sound history. An internet connection and an available source are required. Other apps and iOS can interrupt playback.",
+    guideUrl: "https://www.asdftq.com/tokbgm/",
+    releaseStatus: "in-review",
+    visible: false,
+    links: [{ platform: "iOS", action: "Get on the App Store", url: "https://apps.apple.com/app/id6829609860?utm_source=asdftq&utm_medium=catalog&utm_campaign=tokbgm&utm_content=catalog" }]
+  },
+  {
     id: "equilzer",
     name: "Equilzer",
     icon: "icons/equilzer.png",
