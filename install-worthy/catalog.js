@@ -4,6 +4,23 @@
 // Android, another browser, or the web. Set `visible` to false to stage it.
 window.INSTALL_WORTHY_CATALOG = [
   {
+    id: "plushie-studio",
+    shortName: "Plushie Studio",
+    name: "Plushie Studio: 3D Play",
+    icon: "icons/plushie-studio.png",
+    description: "Play with Mochi, a soft 3D plushie you can squeeze, stretch, and pose on iPhone and iPad.",
+    firstStep: "Start with Mochi. Drag a paw, then let go to watch it settle back into place.",
+    details: "Record up to 60 seconds of play, turn the camera as you replay it, and save a silent video from your favorite angle. Mochi is free. Unlock more friends with tickets or get access to the collection with a Plushie Club subscription.",
+    resources: [
+      { label: "Official website", url: "https://plushiestudio.app/" },
+      { label: "Support", url: "https://plushiapi.asdftq.com/support" },
+      { label: "App privacy", url: "https://plushiapi.asdftq.com/privacy" },
+      { label: "Terms of use", url: "https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" }
+    ],
+    visible: true,
+    links: [{ platform: "iOS", action: "Get on the App Store", url: "https://apps.apple.com/app/id6821730596?utm_source=asdftq&utm_medium=catalog&utm_campaign=plushie-studio&utm_content=catalog" }]
+  },
+  {
     id: "tokbgm",
     shortName: "TokBGM",
     name: "TokBGM: Sound Countdown",
