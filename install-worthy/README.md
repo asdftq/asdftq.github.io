@@ -32,3 +32,7 @@ Stable first-use links use `?installed=quietsense`, `?installed=jet-lag-bye`, `?
 TokBGM 1.0.0 (6829609860) is WAITING_FOR_REVIEW in the Hwechul Cho account; public US App Store lookup returns no listing. It is registered in `catalog.js` as `tokbgm` with `visible: false`, so it is absent from install links, generated catalog pages and its sitemap until a public release is verified. The studio homepage links to an explicitly In App Review preview at `/tokbgm/`; no install CTA is shown there.
 
 The real 128×128 icon was downloaded from Apple's uploaded-build artwork URL, stored at `../assets/apps/tokbgm/icon-128.png`, and copied unchanged to `icons/tokbgm.png`. Its exact URL, build state and owned screenshot/preview provenance are in `../assets/apps/tokbgm/sources.json`. A pending-build icon is not evidence of a public release. On first public release, verify ASC and public availability, set `visible: true`, refresh the landing-page status/download CTA and indexability, and run the catalog generator.
+
+## Plushie Studio (2026-11-18)
+
+Plushie Studio: 3D Play 1.1.31 (6821730596) is publicly available for iPhone and iPad in the US App Store. The homepage, catalog and `?installed=plushie-studio` use the same [official 128×128 Apple artwork](https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/61/83/b8/6183b89f-5e06-52fd-57bb-c213570037fe/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/128x128bb.png) saved unchanged as `icons/plushie-studio.png`.
