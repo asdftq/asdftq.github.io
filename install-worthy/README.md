@@ -19,7 +19,7 @@ Hwechul Cho ASC and the public US App Store confirm TimerBar 1.4.2 (6744717499),
 All four icons are unmodified, official Apple-served 128×128 PNG renditions. Source URLs, date and owned screenshot provenance are checked in at `../assets/apps/<product-id>/sources.json`:
 
 - jet-lag-bye: `https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/17/52/34/175234bc-4b2a-54d2-6c15-c046554cb1ba/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/128x128bb.png`
-- quietsense: `https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b7/f6/1f/b7f61fc6-cb81-1f0e-f3d0-2405b040d28e/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/128x128bb.png`
+- quietsense (legacy QuietSense artwork): `https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b7/f6/1f/b7f61fc6-cb81-1f0e-f3d0-2405b040d28e/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/128x128bb.png`
 - spinhop: `https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/39/66/cb/3966cb2f-5258-883c-19b9-e57026a38edd/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/128x128bb.png`
 - timerbar: `https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2a/f5/d1/2af5d1b1-f6ea-712a-34c0-a562d4293513/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/128x128bb.png`
 
@@ -36,3 +36,5 @@ The real 128×128 icon was downloaded from Apple's uploaded-build artwork URL, s
 ## Plushie Studio (2026-11-18)
 
 Plushie Studio: 3D Play 1.1.31 (6821730596) is publicly available for iPhone and iPad in the US App Store. The homepage, catalog and `?installed=plushie-studio` use the same [official 128×128 Apple artwork](https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/61/83/b8/6183b89f-5e06-52fd-57bb-c213570037fe/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/128x128bb.png) saved unchanged as `icons/plushie-studio.png`.
+
+The stable quietsense entry follows the same released App Store ID 6771237461. Its 2.0 name is dB Now. The transition copy identifies both versions. The new 128 px icon comes directly from the dB Now 2.0 AppIcon.png in asdftq/quietsense, commit 406d14e, generated from tools/db-now-icon.svg. The previous store image above belongs to 1.x.
