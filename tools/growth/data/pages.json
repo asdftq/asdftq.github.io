@@ -1068,182 +1068,182 @@
     "path": "/quietsense/",
     "slug": "quietsense",
     "kind": "hub",
-    "title": "QuietSense \u2014 Apartment sound checks, noise logs & city guides",
+    "title": "dB Now \u2014 Decibel Meter for iPhone",
     "scripts": []
   },
   {
     "path": "/quietsense/guides/30-db/",
     "slug": "quietsense",
     "kind": "guide",
-    "title": "What does 30 dB sound like? Apartment context \u2014 QuietSense",
+    "title": "What does 30 dB sound like? Sound level guide \u2014 dB Now",
     "scripts": []
   },
   {
     "path": "/quietsense/guides/35-db/",
     "slug": "quietsense",
     "kind": "guide",
-    "title": "What does 35 dB sound like? Apartment context \u2014 QuietSense",
+    "title": "What does 35 dB sound like? Sound level guide \u2014 dB Now",
     "scripts": []
   },
   {
     "path": "/quietsense/guides/40-db/",
     "slug": "quietsense",
     "kind": "guide",
-    "title": "What does 40 dB sound like? Apartment context \u2014 QuietSense",
+    "title": "What does 40 dB sound like? Sound level guide \u2014 dB Now",
     "scripts": []
   },
   {
     "path": "/quietsense/guides/45-db/",
     "slug": "quietsense",
     "kind": "guide",
-    "title": "What does 45 dB sound like? Apartment context \u2014 QuietSense",
+    "title": "What does 45 dB sound like? Sound level guide \u2014 dB Now",
     "scripts": []
   },
   {
     "path": "/quietsense/guides/50-db/",
     "slug": "quietsense",
     "kind": "guide",
-    "title": "What does 50 dB sound like? Apartment context \u2014 QuietSense",
+    "title": "What does 50 dB sound like? Sound level guide \u2014 dB Now",
     "scripts": []
   },
   {
     "path": "/quietsense/guides/55-db/",
     "slug": "quietsense",
     "kind": "guide",
-    "title": "What does 55 dB sound like? Apartment context \u2014 QuietSense",
+    "title": "What does 55 dB sound like? Sound level guide \u2014 dB Now",
     "scripts": []
   },
   {
     "path": "/quietsense/guides/60-db/",
     "slug": "quietsense",
     "kind": "guide",
-    "title": "What does 60 dB sound like? Apartment context \u2014 QuietSense",
+    "title": "What does 60 dB sound like? Sound level guide \u2014 dB Now",
     "scripts": []
   },
   {
     "path": "/quietsense/guides/65-db/",
     "slug": "quietsense",
     "kind": "guide",
-    "title": "What does 65 dB sound like? Apartment context \u2014 QuietSense",
+    "title": "What does 65 dB sound like? Sound level guide \u2014 dB Now",
     "scripts": []
   },
   {
     "path": "/quietsense/guides/70-db/",
     "slug": "quietsense",
     "kind": "guide",
-    "title": "What does 70 dB sound like? Apartment context \u2014 QuietSense",
+    "title": "What does 70 dB sound like? Sound level guide \u2014 dB Now",
     "scripts": []
   },
   {
     "path": "/quietsense/guides/75-db/",
     "slug": "quietsense",
     "kind": "guide",
-    "title": "What does 75 dB sound like? Apartment context \u2014 QuietSense",
+    "title": "What does 75 dB sound like? Sound level guide \u2014 dB Now",
     "scripts": []
   },
   {
     "path": "/quietsense/guides/80-db/",
     "slug": "quietsense",
     "kind": "guide",
-    "title": "What does 80 dB sound like? Apartment context \u2014 QuietSense",
+    "title": "What does 80 dB sound like? Sound level guide \u2014 dB Now",
     "scripts": []
   },
   {
     "path": "/quietsense/guides/85-db/",
     "slug": "quietsense",
     "kind": "guide",
-    "title": "What does 85 dB sound like? Apartment context \u2014 QuietSense",
+    "title": "What does 85 dB sound like? Sound level guide \u2014 dB Now",
     "scripts": []
   },
   {
     "path": "/quietsense/guides/90-db/",
     "slug": "quietsense",
     "kind": "guide",
-    "title": "What does 90 dB sound like? Apartment context \u2014 QuietSense",
+    "title": "What does 90 dB sound like? Sound level guide \u2014 dB Now",
     "scripts": []
   },
   {
     "path": "/quietsense/cities/new-york/",
     "slug": "quietsense",
     "kind": "guide",
-    "title": "New York apartment noise: local guidance & logging \u2014 QuietSense",
+    "title": "New York noise guidance \u2014 dB Now",
     "scripts": []
   },
   {
     "path": "/quietsense/cities/portland/",
     "slug": "quietsense",
     "kind": "guide",
-    "title": "Portland apartment noise: local guidance & logging \u2014 QuietSense",
+    "title": "Portland noise guidance \u2014 dB Now",
     "scripts": []
   },
   {
     "path": "/quietsense/cities/seattle/",
     "slug": "quietsense",
     "kind": "guide",
-    "title": "Seattle apartment noise: local guidance & logging \u2014 QuietSense",
+    "title": "Seattle noise guidance \u2014 dB Now",
     "scripts": []
   },
   {
     "path": "/quietsense/cities/washington-dc/",
     "slug": "quietsense",
     "kind": "guide",
-    "title": "Washington, DC apartment noise: local guidance & logging \u2014 QuietSense",
+    "title": "Washington, DC noise guidance \u2014 dB Now",
     "scripts": []
   },
   {
     "path": "/quietsense/cities/philadelphia/",
     "slug": "quietsense",
     "kind": "guide",
-    "title": "Philadelphia apartment noise: local guidance & logging \u2014 QuietSense",
+    "title": "Philadelphia noise guidance \u2014 dB Now",
     "scripts": []
   },
   {
     "path": "/quietsense/cities/austin/",
     "slug": "quietsense",
     "kind": "guide",
-    "title": "Austin apartment noise: local guidance & logging \u2014 QuietSense",
+    "title": "Austin noise guidance \u2014 dB Now",
     "scripts": []
   },
   {
     "path": "/quietsense/cities/san-diego/",
     "slug": "quietsense",
     "kind": "guide",
-    "title": "San Diego apartment noise: local guidance & logging \u2014 QuietSense",
+    "title": "San Diego noise guidance \u2014 dB Now",
     "scripts": []
   },
   {
     "path": "/quietsense/cities/phoenix/",
     "slug": "quietsense",
     "kind": "guide",
-    "title": "Phoenix apartment noise: local guidance & logging \u2014 QuietSense",
+    "title": "Phoenix noise guidance \u2014 dB Now",
     "scripts": []
   },
   {
     "path": "/quietsense/cities/houston/",
     "slug": "quietsense",
     "kind": "guide",
-    "title": "Houston apartment noise: local guidance & logging \u2014 QuietSense",
+    "title": "Houston noise guidance \u2014 dB Now",
     "scripts": []
   },
   {
     "path": "/quietsense/cities/minneapolis/",
     "slug": "quietsense",
     "kind": "guide",
-    "title": "Minneapolis apartment noise: local guidance & logging \u2014 QuietSense",
+    "title": "Minneapolis noise guidance \u2014 dB Now",
     "scripts": []
   },
   {
     "path": "/quietsense/cities/raleigh/",
     "slug": "quietsense",
     "kind": "guide",
-    "title": "Raleigh apartment noise: local guidance & logging \u2014 QuietSense",
+    "title": "Raleigh noise guidance \u2014 dB Now",
     "scripts": []
   },
   {
     "path": "/quietsense/cities/los-angeles/",
     "slug": "quietsense",
     "kind": "guide",
-    "title": "Los Angeles apartment noise: local guidance & logging \u2014 QuietSense",
+    "title": "Los Angeles noise guidance \u2014 dB Now",
     "scripts": []
   },
   {
