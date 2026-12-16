@@ -38,3 +38,13 @@ The real 128×128 icon was downloaded from Apple's uploaded-build artwork URL, s
 Plushie Studio: 3D Play 1.1.31 (6821730596) is publicly available for iPhone and iPad in the US App Store. The homepage, catalog and `?installed=plushie-studio` use the same [official 128×128 Apple artwork](https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/61/83/b8/6183b89f-5e06-52fd-57bb-c213570037fe/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/128x128bb.png) saved unchanged as `icons/plushie-studio.png`.
 
 The stable quietsense entry follows the same released App Store ID 6771237461. Its 2.0 name is dB Now. App Store Connect and the US storefront confirmed version 2.0.0 on 2026-12-15. The published 128 px icon comes from Apple at `https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/55/e1/cf/55e1cf6c-0b85-d9dc-455f-b6b15cfcdccb/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/128x128bb.png`. The previous store image above belongs to 1.x.
+
+## Chrome extension pages
+
+Each Chrome entry in `catalog.js` supplies its search title, first step, help answers and preview version. The preview is a labeled look at the extension UI. The Chrome Web Store determines which version installs. Keep the checked-in `<id>/preview.png` identical to the corresponding 1280×800 store capture. Reuse it for the page, social preview and SoftwareApplication screenshot. Preserve each install hook and the original published icon.
+
+| Product | Icon in product repository | Preview source |
+| --- | --- | --- |
+| Equilzer | `../eq/icons/icon128.png` | `../eq/store-assets/screenshots/01-clear-voice.png` |
+| Focus Lane | `../workmode/assets/icon-128.png` | `../workmode/store/assets/screenshot-focus-active-1280x800.png` |
+| Right Click Share | `../right-click-share/extension/icons/icon-128.png` | `../right-click-share/store-assets/screenshots/01-share-image.png` |

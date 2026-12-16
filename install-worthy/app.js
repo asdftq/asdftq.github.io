@@ -21,7 +21,14 @@
     heroIcon.alt = `${installedProject.name} icon`;
     heroIcon.hidden = false;
     document.getElementById("installedCopy").textContent = installedProject.firstStep;
-    document.getElementById("installedNote").hidden = false;
+    const note = document.getElementById("installedNote");
+    note.hidden = false;
+    if (installedProject.help) {
+      const help = document.createElement("a");
+      help.href = `${installedProject.id}/#help`;
+      help.textContent = "Quick help";
+      note.append(help);
+    }
   }
 })();
 
