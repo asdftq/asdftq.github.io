@@ -84,8 +84,8 @@ window.INSTALL_WORTHY_CATALOG = [
     name: "dB Now: Decibel Meter",
     icon: "icons/quietsense.png",
     description: "See how loud it is on your iPhone. Try three free sound checks, up to 60 seconds each, and keep your results.",
-    firstStep: "In dB Now 2.0, allow microphone access to see the live sound level. Tap Mark to remember a moment or Finish to compare checks.",
-    details: "dB Now is the new name for QuietSense. The App Store may still show the earlier version during the switch. Version 2.0 shows estimated dBA, a 30-second graph, and average and maximum levels. No audio is saved or transcribed. Further measurements after three free checks require Pro. Saved results and CSV export stay available.",
+    firstStep: "Allow microphone access to see the live sound level. Tap Mark to remember a moment or Finish to compare checks.",
+    details: "See the estimated sound level in dBA, a 30-second graph, and the average and maximum levels. No audio is saved or transcribed. Further measurements after three free checks require Pro. Saved results and CSV export stay available.",
     guideUrl: "https://www.asdftq.com/quietsense/",
     visible: true,
     links: [{ platform: "iOS", action: "Get on the App Store", url: "https://apps.apple.com/app/id6771237461?utm_source=asdftq&utm_medium=catalog&utm_campaign=quietsense&utm_content=catalog" }]
