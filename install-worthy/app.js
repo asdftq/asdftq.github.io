@@ -12,9 +12,12 @@
   }
 
   if (installedProject) {
-    document.title = `${installedProject.name} is ready — Install Worthy`;
+    const heading = installedProject.preview
+      ? installedProject.name
+      : `${installedProject.shortName || installedProject.name} is ready.`;
+    document.title = `${installedProject.name} — Installed · Install Worthy`;
     document.getElementById("heroEyebrow").textContent = "Thanks for installing";
-    document.getElementById("hero-title").textContent = `${installedProject.shortName || installedProject.name} is ready.`;
+    document.getElementById("hero-title").textContent = heading;
     document.getElementById("heroCopy").textContent = installedProject.description;
     const heroIcon = document.getElementById("installedIcon");
     heroIcon.src = installedProject.icon;

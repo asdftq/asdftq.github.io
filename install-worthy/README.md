@@ -45,6 +45,6 @@ Each Chrome entry in `catalog.js` supplies its search title, first step, help an
 
 | Product | Icon in product repository | Preview source |
 | --- | --- | --- |
-| Equilzer | `../eq/icons/icon128.png` | `../eq/store-assets/screenshots/01-clear-voice.png` |
-| Focus Lane | `../workmode/assets/icon-128.png` | `../workmode/store/assets/screenshot-focus-active-1280x800.png` |
-| Right Click Share | `../right-click-share/extension/icons/icon-128.png` | `../right-click-share/store-assets/screenshots/01-share-image.png` |
+| Audio Equalizer for Tabs | `../eq/icons/icon128.png` | `../eq/store-assets/screenshots/01-clear-voice.png` |
+| Block Websites by URL | `../workmode/assets/icon-128.png` | `../workmode/store/assets/screenshot-focus-active-1280x800.png` |
+| Share from the Right-Click Menu | `../right-click-share/extension/icons/icon-128.png` | `../right-click-share/store-assets/screenshots/00-macos-share.png` |

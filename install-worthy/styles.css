@@ -473,6 +473,8 @@ h1 {
 }
 
 .extension-brand { display: flex; align-items: center; gap: 14px; margin-bottom: 18px; }
+.extension-brand img, .hero-icon { border-radius: 22%; }
+.hero-icon:not([hidden]) ~ h1 { text-wrap: balance; }
 .extension-brand .eyebrow { margin: 0; }
 .extension-hero h1 { font-size: clamp(40px, 5vw, 56px); text-wrap: balance; }
 .extension-hero .hero-copy { margin-top: 14px; text-wrap: pretty; }
