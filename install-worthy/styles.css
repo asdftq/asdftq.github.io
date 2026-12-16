@@ -460,3 +460,80 @@ h1 {
     transition: none;
   }
 }
+
+/* Product pages keep the install action next to the actual extension. */
+.extension-hero,
+.extension-help {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr);
+  align-items: center;
+  gap: clamp(28px, 5vw, 60px);
+  padding: clamp(36px, 5vw, 64px) 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.extension-brand { display: flex; align-items: center; gap: 14px; margin-bottom: 18px; }
+.extension-brand .eyebrow { margin: 0; }
+.extension-hero h1 { font-size: clamp(40px, 5vw, 56px); text-wrap: balance; }
+.extension-hero .hero-copy { margin-top: 14px; text-wrap: pretty; }
+.extension-hero .hero-actions { gap: 22px; margin-top: 24px; }
+.extension-hero .project-link {
+  padding: 12px 24px;
+  background: var(--green);
+  color: white;
+  border: 0;
+  font-size: 16px;
+}
+.extension-hero .project-link:hover { background: var(--green-dark); }
+.extension-hero .project-link:active { transform: scale(.98); }
+.extension-hero figure { margin: 0; position: relative; font-size: 13px; color: var(--muted); }
+.extension-hero figure a { display: block; color: var(--green); }
+.extension-hero figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 14px;
+  box-shadow: var(--shadow);
+}
+.extension-hero figcaption { margin-top: 12px; }
+.extension-hero figure span { position: absolute; right: 0; bottom: 0; font-weight: 650; }
+.extension-hero figure a:hover span { text-decoration: underline; }
+.extension-hero .hero-actions a + a,
+.extension-help nav, #installedNote a {
+  color: var(--green);
+  font-size: 14px;
+  font-weight: 650;
+  text-underline-offset: 4px;
+}
+#installedNote a { display: inline-block; margin-top: 10px; }
+.extension-help { grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); align-items: start; }
+#help {
+  scroll-margin-top: 24px;
+  margin: 0;
+  font: 500 36px/1.1 ui-serif, Georgia, serif;
+  letter-spacing: -.04em;
+}
+.extension-help > div p { color: #4f584f; margin: 12px 0 24px; }
+.extension-help details { border-top: 1px solid var(--line); }
+.extension-help details:last-of-type { border-bottom: 1px solid var(--line); }
+.extension-help summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding: 16px 0;
+  font-weight: 650;
+  cursor: pointer;
+  list-style: none;
+}
+.extension-help summary::-webkit-details-marker { display: none; }
+.extension-help summary::after { content: "+"; font: 22px/1 system-ui; color: var(--green); }
+.extension-help details[open] summary::after { content: "−"; }
+.extension-help summary:hover { color: var(--green); }
+.extension-help details p { font-size: 15px; margin: -4px 0 18px; }
+.extension-help nav { margin-top: 20px; }
+@media (max-width: 760px) {
+  .extension-hero, .extension-help { grid-template-columns: minmax(0, 1fr); }
+  .extension-brand img { width: 42px; height: 42px; }
+  .extension-hero .hero-copy { font-size: 17px; }
+}
